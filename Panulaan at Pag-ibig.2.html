@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panulaan at Pag-ibig</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f5e0c3;
+    margin: 0;
+    padding: 20px;
+}
+
+.main-title {
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    color: #8b5e3c;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+
+input, textarea {
+    width: 80%;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    background: rgba(255, 248, 220, 0.8);
+    color: #3e2723;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #8b6f47;
+}
+
+input:focus, textarea:focus {
+    transform: scale(1.02);
+    background: rgba(255, 248, 220, 1);
+}
+
+
+button {
+    padding: 10px 20px;
+    background: #6f4e37;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+.poem-section-title {
+    font-family: 'Georgia', serif;
+    font-size: 30px;
+    color: #8b5e3c;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    margin-top: 30px;
+}
+
+.poem {
+    background: rgba(210, 180, 140, 0.85);
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    color: #3e2723;
+}
+
+.poem h3 {
+    margin: 0;
+    font-family: Georgia, serif;
+}
+
+.poem small {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.poem p {
+    white-space: pre-line;
+    text-align: center;
+}
+
+
+.deleteBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background:  #6f4e37;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+/* Like button */
+.poem button {
+    margin-top: 10px;
+    margin-right: 5px;
+</style>
+
+<body>
+
+    <h1 class="main-title">Panulaan at Pag-ibig</h1>
+
+    <textarea id="poemInput" placeholder="Enter your Poem here"></textarea><br>
+    <button onclick="addPoem()">Save your Poem</button>
+
+    <br><br>
+
+    <div id="poemList"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
